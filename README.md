@@ -8,14 +8,10 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Method](https://img.shields.io/badge/Method-Training--free-7C3AED)
-![Course](https://img.shields.io/badge/SJTU-AI3602-0F766E)
 
 [English](README.en.md) · [项目海报](docs/assets/poster.pdf) · [快速开始](#快速开始) · [实验细节](docs/EXPERIMENTS.zh-CN.md)
 
 *Recovering Friendship Links for Low-Degree Users with Three-Hop Paths*
-
-Ruiqi Yang · Xiang Li · Minghao Fang  
-Shanghai Jiao Tong University · AI3602 数据挖掘课程项目
 
 </div>
 
