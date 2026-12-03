@@ -1,0 +1,4 @@
+# Runtime dependencies. Verified versions are recorded in docs/REPRODUCING.md.
+numpy>=1.23
+scipy>=1.9
+matplotlib>=3.6
